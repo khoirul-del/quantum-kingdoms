@@ -1,0 +1,63 @@
+body{
+    margin:0;
+    text-align:center;
+    font-family:Arial;
+    background:linear-gradient(to right,#050505,#111133);
+    color:white;
+}
+
+h1{
+    color:gold;
+    font-size:40px;
+    text-shadow:0 0 20px gold;
+}
+
+#infoTurn{
+    margin:20px;
+    font-size:24px;
+}
+
+#board{
+    width:640px;
+    height:640px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(8,80px);
+    border:5px solid gold;
+    box-shadow:0 0 30px gold;
+}
+
+.cell{
+    width:80px;
+    height:80px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    cursor:pointer;
+}
+
+.white{ background:#f5deb3; }
+.black{ background:#5b3a29; }
+
+.selected{
+    background:cyan !important;
+}
+
+.controls{
+    margin-top:20px;
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    background:gold;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:10px;
+}
+
+button:hover{
+    background:orange;
+}
